@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Unit 7 Review Quiz</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,500;9..40,600;9..40,700&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, clear review quiz for college students
+   IDEA: a dark burgundy Unit 7 quiz card tied with thin coquette ribbon bows
+   PICTURE: one large question card at a time with big answer buttons
+   COLOUR and TYPE: dark burgundy everywhere, blush-pink ribbons and accents, cream text; DM Sans + Inter
+   LAYOUT: pastel header, start card with name, question card, results with answer review */
+:root{color-scheme:dark;--bg:#3a0b18;--ink:#fbecef;--mut:#d9aab6;--zone:#521628;--line:#6e2a3e;--acc:#f6c1cf;--card:#46101f;--ok:#3ccf74;--okbg:#17432a;--no:#ff8787;--nobg:#ffd6d6;--bur:#f6c1cf}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cg fill='none' stroke='%23f6c1cf' stroke-width='1.6' stroke-linecap='round' opacity='.07'%3E%3Cpath d='M40 30c-6-9-18-11-19-4s12 8 19 5zm0 0c6-9 18-11 19-4s-12 8-19 5zm-2 2c-3 7-7 12-4 19m6-19c3 7 7 12 4 19'/%3E%3Cpath d='M120 110c-6-9-18-11-19-4s12 8 19 5zm0 0c6-9 18-11 19-4s-12 8-19 5zm-2 2c-3 7-7 12-4 19m6-19c3 7 7 12 4 19'/%3E%3C/g%3E%3C/svg%3E");color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"DM Sans",system-ui,sans-serif;line-height:1.15;text-wrap:balance;margin:0}
+code{font:14px "JetBrains Mono",ui-monospace,monospace;background:var(--zone);padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
+button{font:inherit;cursor:pointer;color:inherit}:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.wrap{max-width:820px;margin:0 auto;padding:0 max(4vw,16px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="bow" viewBox="0 0 100 110">
+<g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+<path d="M50 30 C38 10 12 4 10 20 C8 36 34 38 50 32Z" fill="currentColor" fill-opacity=".18" stroke-width="3.2"/>
+<path d="M50 30 C62 10 88 4 90 20 C92 36 66 38 50 32Z" fill="currentColor" fill-opacity=".18" stroke-width="3.2"/>
+<path d="M44 22 C34 14 20 12 18 20" stroke-width="1.6" opacity=".55"/><path d="M56 22 C66 14 80 12 82 20" stroke-width="1.6" opacity=".55"/>
+<path d="M47 35 C40 50 30 62 36 78 C40 90 30 98 26 106" stroke-width="3.2"/>
+<path d="M53 35 C60 50 70 62 64 78 C60 90 70 98 74 106" stroke-width="3.2"/>
+</g>
+<ellipse cx="50" cy="31" rx="5.5" ry="6.5" fill="currentColor"/>
+</symbol>
+</defs></svg>
+
+<style>
+.head{background:linear-gradient(160deg,#5a1426,#3a0b18 70%);color:#fbecef;border-bottom:1px solid #6e2a3e;padding:clamp(28px,5vw,52px) 0 clamp(24px,4vw,40px);position:relative;overflow:hidden}
+.head .wrap{position:relative;z-index:1}
+.kick{margin:0 0 8px;font:600 13px Inter,sans-serif;color:#f6c1cf}
+.head h1{font-size:clamp(32px,5vw,46px);color:#fff5f7}
+.head p{margin:10px 0 0;color:#e7c3cd;max-width:60ch}
+.deco{position:absolute;pointer-events:none}.d1{width:150px;height:165px;right:5%;top:10px;color:#f6c1cf;opacity:.95;transform:rotate(-6deg)}.d2{width:54px;height:60px;left:2%;top:18px;color:#f6c1cf;opacity:.5;transform:rotate(14deg)}
+.head::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:linear-gradient(90deg,transparent,#f6c1cf,transparent);opacity:.6}
+@media(max-width:600px){.d2{display:none}.d1{width:60px;height:66px;right:10px;top:8px;opacity:.6}}
+</style>
+<header class="head">
+<svg class="deco d1" viewBox="0 0 100 110"><use href="#bow"/></svg><svg class="deco d2" viewBox="0 0 100 110"><use href="#bow"/></svg>
+<div class="wrap">
+<p class="kick">Associate Diploma in Software Development · Review quiz</p>
+<h1>Unit 7 review quiz</h1>
+<p>Use programming methods and program in Java: 90 short multiple-choice questions, 30 for each lesson. Enter your name, pick an answer and you'll see right away whether it's correct, with a one-line explanation.</p>
+</div>
+</header>
+
+<style>
+main{padding:28px 0 60px}
+.cbow{position:absolute;top:-30px;right:24px;width:58px;height:64px;color:#f6c1cf}
+.card{background:var(--card);border:1px solid var(--line);border-top:2px solid #f6c1cf;box-shadow:0 20px 40px -24px rgba(0,0,0,.6);border-radius:14px;position:relative;padding:clamp(18px,3vw,30px)}
+.start h2{font-size:24px;margin-bottom:6px}.start .sub{color:var(--mut);margin:0 0 18px}
+.topics{margin-top:12px}.choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.choice i{font-style:normal}
+.choice{border:2px solid var(--line);background:var(--bg);border-radius:12px;padding:14px 16px;text-align:start;min-height:44px}
+.choice b{display:block;font:600 18px "DM Sans",sans-serif}.choice span{color:var(--mut);font-size:14px}
+.choice[aria-pressed=true]{border-color:var(--acc);background:var(--zone)}
+.topics{margin:18px 0 0;padding:14px 16px;background:var(--zone);border-radius:10px;font-size:15px;color:var(--mut)}
+.topics b{color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:20px}
+.btn{min-height:48px;padding:0 22px;border-radius:10px;border:2px solid var(--line);background:var(--bg);font-weight:600}
+.btn.main{background:#f6c1cf;border-color:#f6c1cf;color:#3a0b18}
+.nm{display:block;font:600 16px "DM Sans",sans-serif;margin:0 0 8px}
+.nin{width:100%;max-width:420px;min-height:48px;font:16px Inter,sans-serif;padding:0 14px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink)}
+.nin.bad{border-color:#ff9aa6}.err{color:#ff9aa6;font-size:14px;margin:6px 0 0}.err[hidden]{display:none}
+.who{font-size:15px;color:var(--mut);margin:0 0 4px}.who b{color:var(--ink)}
+.chk{display:flex;align-items:center;gap:8px;color:var(--mut);font-size:15px;min-height:44px}.chk input{width:20px;height:20px;accent-color:#f6c1cf}
+@media(max-width:600px){.choices{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main><div class="wrap">
+
+<section class="card start" id="start">
+<svg class="cbow" viewBox="0 0 100 110" aria-hidden="true"><use href="#bow"/></svg>
+<h2>Before you start</h2>
+<p class="sub">Every question has one correct answer. Take your time.</p>
+<label class="nm" for="name">Your full name</label>
+<input class="nin" id="name" type="text" autocomplete="name" placeholder="e.g. Reem Alqahtani" maxlength="60">
+<p class="err" id="err" hidden>Please enter your name to start the quiz.</p>
+<p class="nm" style="margin-top:18px">Choose what to review</p>
+<div class="choices" id="choices">
+<button class="choice" data-s="all" aria-pressed="true"><b>All lessons</b><span id="n-all"></span></button>
+<button class="choice" data-s="l1" aria-pressed="false"><b>Lesson 1</b><span>Java and OOP · <i id="n-l1"></i></span></button>
+<button class="choice" data-s="l2" aria-pressed="false"><b>Lesson 2</b><span>Algorithms, data and sorting · <i id="n-l2"></i></span></button>
+<button class="choice" data-s="l3" aria-pressed="false"><b>Lesson 3</b><span>User interfaces and events · <i id="n-l3"></i></span></button>
+</div>
+<div class="topics" id="topics"></div>
+<div class="row">
+<button class="btn main" id="go">Start the quiz</button>
+<label class="chk"><input type="checkbox" id="mix" checked> Mix up the question order</label>
+</div>
+</section>
+
+<style>
+.quiz[hidden],.res[hidden],.start[hidden]{display:none}
+.top{display:flex;justify-content:space-between;gap:12px;align-items:center;font-size:14px;color:var(--mut);margin-bottom:8px}
+.bar{height:8px;border-radius:4px;background:var(--zone);overflow:hidden;margin-bottom:18px}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#c97a8f,#f6c1cf);transition:width .3s}
+.tag{display:inline-block;font:600 12px Inter,sans-serif;color:var(--acc);background:var(--zone);border:1px solid var(--line);border-radius:6px;padding:2px 8px;margin-bottom:10px}
+.qt{font:600 clamp(20px,2.6vw,24px)/1.35 "DM Sans",sans-serif;margin:0 0 18px}
+.opts{display:grid;gap:10px}
+.opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:start;border:2px solid var(--line);background:var(--bg);border-radius:12px;padding:14px 16px;min-height:52px;font-size:16px;transition:border-color .15s}
+.opt:hover:not(:disabled){border-color:#f6c1cf}
+.opt .l{flex:none;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--zone);font-weight:700;font-size:14px;color:var(--acc)}
+.opt.ok{border-color:var(--ok);background:var(--okbg)}.opt.ok .l{background:var(--ok);color:#12251a}
+.opt.no{border-color:#ff8787;background:#ffd6d6;color:#3a0b18}.opt.no .l{background:#ff8787;color:#3a0b18}
+.opt:disabled{cursor:default}
+.fb{margin-top:16px;padding:14px 16px;border-radius:10px;font-size:15px}.fb[hidden]{display:none}
+.fb.g{background:var(--okbg);color:var(--ink);border-left:4px solid var(--ok)}.fb.r{background:#ffd6d6;color:#3a0b18;border-left:4px solid #ff6b6b}
+.fb b{display:block;margin-bottom:2px}
+.nav{display:flex;justify-content:space-between;gap:10px;margin-top:20px;position:sticky;bottom:0;padding:12px 0;background:var(--card);z-index:2}
+#next{display:inline-flex!important;align-items:center}#next:disabled{opacity:.45;cursor:not-allowed}
+</style>
+<section class="card quiz" id="quiz" hidden>
+<div class="top"><span id="count"></span><span id="score"></span></div>
+<p class="who" id="who1"></p>
+<div class="bar"><i id="fill"></i></div>
+<span class="tag" id="tag"></span>
+<h2 class="qt" id="qt"></h2>
+<div class="opts" id="opts"></div>
+<div class="fb" id="fb" aria-live="polite" hidden></div>
+<div class="nav"><button class="btn" id="quit">End quiz</button><button class="btn main" id="next" disabled>Next question →</button></div>
+</section>
+
+<style>
+.res h2{font-size:26px}
+.big{display:flex;align-items:baseline;gap:14px;margin:12px 0 4px}.big b{font:700 clamp(44px,8vw,64px)/1 "DM Sans",sans-serif;color:var(--acc)}.big span{color:var(--mut)}
+.msg{margin:0 0 16px}
+.units{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:0 0 18px}
+.u{background:var(--zone);border-radius:10px;padding:12px 14px}.u b{display:block;font-family:"DM Sans"}.u .m{height:6px;border-radius:3px;background:var(--line);margin-top:8px;overflow:hidden}.u .m i{display:block;height:100%;background:#f6c1cf}
+.rev h3{font-size:19px;margin:22px 0 10px}
+.ri{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:8px;background:var(--bg)}
+.ri p{margin:0}.ri .q{font-weight:600}.ri .a{color:var(--ok);font-size:15px}.ri .y{display:inline-block;background:#ffd6d6;color:#3a0b18;border-radius:6px;padding:2px 8px;margin:4px 0;font-size:15px}.ri .e{color:var(--mut);font-size:14px}
+.tabs2{display:flex;gap:8px;flex-wrap:wrap}.tabs2 button{min-height:40px;padding:0 14px;border-radius:8px;border:2px solid var(--line);background:var(--bg);font-weight:600;font-size:15px}.tabs2 button[aria-pressed=true]{border-color:var(--bur);background:var(--zone);color:var(--acc)}
+</style>
+<section class="card res" id="res" hidden>
+<svg class="cbow" viewBox="0 0 100 110" aria-hidden="true"><use href="#bow"/></svg>
+<p class="who" id="who2"></p>
+<h2 id="rh">Your result</h2>
+<div class="big"><b id="pct"></b><span id="raw"></span></div>
+<p class="msg" id="msg"></p>
+<div class="units" id="units"></div>
+<div class="row"><button class="btn main" id="again">Try again</button><button class="btn" id="redo" hidden>Retry only the ones I missed</button><button class="btn" id="home">Choose another unit</button></div>
+<div class="rev">
+<h3>Review the answers</h3>
+<div class="tabs2"><button data-f="miss" aria-pressed="true">Missed</button><button data-f="all" aria-pressed="false">All questions</button></div>
+<div id="list" style="margin-top:12px"></div>
+</div>
+</section>
+
+</div></main>
+
+<script>
+{
+/* [unit, topic, question, correct answer, wrong answers..., explanation] */
+const Q=[
+["l1","Java and the JVM","Who created Java?","James Gosling at Sun Microsystems",["Bill Gates at Microsoft","Dennis Ritchie at Bell Labs","Guido van Rossum"],"Java was made by James Gosling at Sun Microsystems."],
+["l1","Java and the JVM","What does \"portable\" mean in Java?","The same program runs on different computers",["It only runs on Windows","It cannot be copied","It runs without a computer"],"Portable means you write it once and run it anywhere."],
+["l1","Java and the JVM","What runs Java bytecode?","The JVM (Java Virtual Machine)",["The text editor","The keyboard","The printer"],"The JVM reads the bytecode and runs it. Each operating system has its own JVM."],
+["l1","Java and the JVM","Which part of the JVM removes objects that are no longer used?","Garbage Collector",["Class Loader","Bytecode Verifier","Security Manager"],"The Garbage Collector frees memory."],
+["l1","Java and the JVM","What is a package?","A group of related classes",["A single variable","A web server","A type of loop"],"A package is like a folder that keeps related classes together."],
+["l1","Objects and classes","What is a class?","A blueprint for making objects",["One real object","A type of loop","A web page"],"A class is the plan. Objects are made from it."],
+["l1","Objects and classes","What is an object?","An instance (one example) of a class",["The plan for a class","A Java keyword","A type of loop"],"An object is a real thing made from a class."],
+["l1","Objects and classes","Which of these is an object of the Car class?","My red Toyota",["Car","Color","drive()"],"Car is the class. My red Toyota is one real example, so it is an object."],
+["l1","Objects and classes","Which one is an attribute (data) in a Car class?","color",["drive()","brake()","reverse()"],"Attributes describe the object. Methods (with brackets) are actions."],
+["l1","Objects and classes","Which one is a method (action) in a Car class?","drive()",["color","price","brand"],"Methods are things the object can do."],
+["l1","Objects and classes","What does every object have?","Data (state) and actions (behavior)",["Only a name","Only actions","Nothing"],"Example: a phone has a color (data) and can call() (action)."],
+["l1","OOP concepts","What do we call hiding data inside a class and using methods to reach it?","Encapsulation",["Inheritance","Polymorphism","Abstraction"],"Encapsulation wraps data and methods into one unit."],
+["l1","OOP concepts","Which OOP concept lets a new class take the properties of an existing class?","Inheritance",["Encapsulation","Abstraction","Sorting"],"Inheritance is a parent–child relationship between classes."],
+["l1","OOP concepts","Which type of inheritance is it when Car comes from one parent class, Vehicle?","Single inheritance",["Multiple inheritance","Polymorphism","Abstraction"],"Single = one parent class."],
+["l1","OOP concepts","Which type of inheritance is it when Student comes from two parents, Athlete and Scholar?","Multiple inheritance",["Single inheritance","Encapsulation","A loop"],"Multiple = more than one parent. Java does this with interfaces."],
+["l1","OOP concepts","Which OOP concept lets you drive a car without knowing how the engine works?","Abstraction",["Polymorphism","Inheritance","Encapsulation"],"Abstraction shows what you need and hides the details."],
+["l1","OOP concepts","What do we call one method name that works in different ways?","Polymorphism",["Abstraction","Inheritance","Encapsulation"],"Poly = many, morph = forms."],
+["l1","OOP concepts","What do we call two methods with the same name but different parameters?","Method overloading",["Method overriding","Inheritance","Encapsulation"],"Overloading happens at compile time."],
+["l1","OOP concepts","What do we call it when a child class rewrites a method from its parent class?","Method overriding",["Method overloading","A constructor","A package"],"Overriding happens at runtime."],
+["l1","OOP concepts","What is salary in Employee.salary(name)?","The message (method)",["The object","The parameter","The package"],"Employee is the object, salary is the message, name is the parameter."],
+["l1","OOP concepts","Which keyword makes a class that cannot create objects by itself?","abstract",["static","import","public"],"An abstract class like Shape is completed by child classes like Circle."],
+["l1","OOP concepts","What does a class do when it implements an interface?","It must write all the interface's methods",["It deletes the interface","It becomes a web page","Nothing"],"An interface is a contract. The class promises to provide its methods."],
+["l1","OOP concepts","Which is a benefit of OOP?","Code is easier to reuse and maintain",["Programs need no classes","Code cannot be reused","Programs have no structure"],"OOP keeps code DRY: Don't Repeat Yourself."],
+["l1","Class libraries","Where do String, Scanner and System come from?","The Java standard class library",["A web browser","A flowchart","A database"],"The standard class library comes with Java."],
+["l1","Class libraries","Which line imports every class in java.util?","import java.util.*;",["import java.util;","include java.util;","use java.util.*;"],"The * means all classes."],
+["l1","Class libraries","Which package is imported automatically in every program?","java.lang",["java.util","java.awt","javax.swing"],"That's why you can use String without importing it."],
+["l1","Applets and servlets","Where does an applet run?","In a web browser",["On the web server","In the database","In the compiler"],"The browser downloads the applet and runs it."],
+["l1","Applets and servlets","Where does a servlet run?","On a web server",["In the web browser","In the keyboard","In a flowchart"],"Example: a servlet runs on the Tomcat server."],
+["l1","Applets and servlets","Which method does a normal Java application start from?","main()",["init()","paint()","doGet()"],"Every application starts at main()."],
+["l1","Applets and servlets","What is an applet NOT allowed to do?","Read or write files on your computer",["Run in a web browser","Show text on a web page","Use the paint() method"],"Applets run in a safe area called a sandbox."],
+["l2","Algorithms","What is an algorithm?","Steps to solve a problem",["A Java error","A type of class","A computer part"],"An algorithm is a list of steps in the right order."],
+["l2","Algorithms","What should you identify before writing an algorithm?","Input, process and output",["Class, object and method","Color, size and shape","Start, loop and stop"],"Example: input two numbers, add them, output the sum."],
+["l2","Algorithms","Which is written in plain words and is not real code?","Pseudocode",["Bytecode","Java code","Machine code"],"Pseudocode uses words like BEGIN, INPUT, PRINT, END."],
+["l2","Algorithms","What does an oval show in a flowchart?","Start or End",["A decision","A calculation","Input or output"],"Ovals are at the top and bottom of a flowchart."],
+["l2","Algorithms","What does a diamond show in a flowchart?","A yes/no decision",["Start or End","Input or output","A calculation"],"A diamond asks a true/false question."],
+["l2","Algorithms","What does a parallelogram show in a flowchart?","Input or output",["A decision","Start or End","A loop counter"],"Example: INPUT num1 or PRINT result."],
+["l2","Algorithms","What is UML used for?","Drawing diagrams of a system",["Compiling Java","Sorting numbers","Running applets"],"UML = Unified Modeling Language."],
+["l2","Structured programming","What are the three control structures?","Sequence, selection and loops",["Input, output and save","Class, object and method","Start, middle and end"],"Sequence = in order, selection = if/else, loops = repeat."],
+["l2","Structured programming","Which control structure repeats code?","Loop",["Sequence","Selection","Comment"],"for and while are loops."],
+["l2","Variables and expressions","What is a variable?","A named place to store data",["A type of loop","A web page","A flowchart shape"],"A variable has a name, a type and a value."],
+["l2","Variables and expressions","What do we call a value that cannot change?","Constant",["Loop","Method","Parameter"],"Variables can change. Constants cannot."],
+["l2","Variables and expressions","What does x += 5 mean?","x = x + 5",["x = 5","x = x * 5","x - 5"],"+= adds to the current value."],
+["l2","Variables and expressions","What does the symbol != mean?","Not equal to",["Equal to","Greater than","AND"],"Example: 5 != 3 is true."],
+["l2","Variables and expressions","What does && mean in Java?","AND",["OR","NOT","Equal to"],"&& is AND, || is OR, ! is NOT."],
+["l2","Data types","Which one is a primitive data type?","boolean",["String","Array","ArrayList"],"Primitive types: int, double, char, boolean."],
+["l2","Data types","What is another name for non-primitive data types?","Reference types",["Loop types","Flowchart types","Number types"],"They are called reference types because they refer to objects."],
+["l2","Data types","Which one is a non-primitive data type?","String",["int","char","double"],"String, arrays, classes, interfaces and enums are non-primitive."],
+["l2","Data types","How does a non-primitive type name usually start?","With an uppercase letter, like String",["With a lowercase letter, like int","With a number","With a symbol"],"Primitive types start with a lowercase letter (int). Non-primitive types start with uppercase (String)."],
+["l2","Data types","Which type can have the value null?","Non-primitive (like String)",["Primitive (like int)","Both, always","Neither"],"Primitive types always hold a value. Non-primitive types can be null."],
+["l2","Data types","Which method gives the number of characters in a String?","length()",["size()","count()","print()"],"Example: \"Java\".length() gives 4."],
+["l2","Data types","What is an enum?","A group of fixed constants",["A type of loop","A sorting method","A web page"],"Example: enum Level { LOW, MEDIUM, HIGH }"],
+["l2","Data types","How should enum constants be written?","In UPPERCASE letters",["In lowercase letters","With numbers only","With spaces"],"Example: LOW, MEDIUM, HIGH, separated by commas."],
+["l2","Data structures","Which principle does a stack follow (like a pile of plates)?","LIFO (Last In, First Out)",["FIFO (First In, First Out)","Random","Alphabetical"],"The last plate on top is the first one you take."],
+["l2","Data structures","Which principle does a queue follow (like a line of people)?","FIFO (First In, First Out)",["LIFO (Last In, First Out)","Random","Largest first"],"The first person in line is served first."],
+["l2","Sorting","What does sorting mean?","Arranging data in order (ascending or descending)",["Deleting data","Hiding data","Printing data"],"Sorting makes data easier to search and use."],
+["l2","Sorting","Which sort compares neighbours and swaps them if they are in the wrong order?","Bubble sort",["Merge sort","Quick sort","Insertion sort"],"After each pass, the largest number \"bubbles up\" to the end."],
+["l2","Sorting","Which sort finds the smallest item and moves it to the front each time?","Selection sort",["Bubble sort","Merge sort","Quick sort"],"Selection sort selects the minimum, then swaps it into place."],
+["l2","Sorting","Which sort works like sorting playing cards in your hand?","Insertion sort",["Selection sort","Quick sort","Merge sort"],"Take the next card and insert it in the right place."],
+["l2","Sorting","Which sort splits the list into halves, then merges them back in order?","Merge sort",["Bubble sort","Selection sort","Insertion sort"],"Merge sort is a divide-and-conquer algorithm."],
+["l2","Sorting","Which sort picks a pivot and puts smaller items on the left and bigger items on the right?","Quick sort",["Merge sort","Bubble sort","Selection sort"],"Quick sort is one of the fastest sorting algorithms."],
+["l3","User interfaces","What is a user interface (UI)?","The part of a program that users interact with",["The code compiler","The computer's memory","A sorting method"],"Users click, type and read through the UI."],
+["l3","User interfaces","What does GUI stand for?","Graphical User Interface",["General User Input","Graphic Utility Index","Global User Internet"],"A GUI uses pictures like windows, buttons and icons."],
+["l3","User interfaces","Which UI uses windows, buttons and icons?","GUI",["Command line interface","Voice UI","No UI"],"Most apps and websites use a GUI."],
+["l3","User interfaces","Which UI lets you type commands?","Command line interface (CLI)",["Touch UI","Voice UI","Menu-driven UI"],"Developers often use the CLI."],
+["l3","User interfaces","Which type of UI is an online shopping site where you pick from options?","Menu-driven UI",["Command line interface","Voice UI","Touch UI"],"You choose what you need from menus."],
+["l3","User interfaces","Which type of UI is a smartphone screen you tap with your finger?","Touch UI",["Voice UI","Command line interface","Menu-driven UI"],"You interact by touching the screen."],
+["l3","User interfaces","Which type of UI do you use when you talk to Siri or Google Assistant?","Voice UI",["Touch UI","Command line interface","Menu-driven UI"],"A voice UI listens to spoken commands."],
+["l3","UI components","Which one is an input control?","Text field",["Label","Chart","Table"],"Input controls let the user enter data: text fields, checkboxes, buttons."],
+["l3","UI components","Which one is an output control?","Label",["Text field","Checkbox","Radio button"],"Output controls show information: labels, tables, charts."],
+["l3","UI components","What are panels, frames and windows?","Containers that hold other controls",["Input controls","Sorting methods","Variables"],"Containers organize the controls on the screen."],
+["l3","UI components","What are menus and toolbars used for?","Navigation and commands",["Storing data","Sorting numbers","Compiling code"],"Example: File → Save."],
+["l3","GUI in NetBeans","What do you add in NetBeans to create a GUI window?","A JFrame Form",["A servlet","A flowchart","An enum"],"Right-click the project → New → JFrame Form."],
+["l3","GUI in NetBeans","Which Java library does JFrame belong to?","Swing (javax.swing)",["java.lang","java.util","Tomcat"],"Swing is Java's library for desktop windows and buttons."],
+["l3","GUI in NetBeans","Which method holds the code that NetBeans writes to create your components?","initComponents()",["main()","destroy()","paint()"],"NetBeans writes initComponents() for you when you design the form."],
+["l3","GUI in NetBeans","Which code reads the text typed in txtName?","txtName.getText()",["txtName.setText(\"\")","txtName.clear()","txtName.print()"],"getText() reads what the user typed."],
+["l3","GUI in NetBeans","Which code clears the text field txtUsername?","txtUsername.setText(\"\")",["txtUsername.getText()","txtUsername.delete()","txtUsername.close()"],"setText(\"\") puts empty text in the field. This is what the Cancel button does."],
+["l3","GUI in NetBeans","Which code shows a message box?","JOptionPane.showMessageDialog()",["txtName.getText()","System.exit(0)","import java.util.*;"],"It pops up a message like \"Login successful!\""],
+["l3","GUI in NetBeans","Which code reads the text from a password field?","txtPassword.getPassword()",["txtPassword.getText(1234)","txtPassword.hide()","txtPassword.print()"],"Password fields use getPassword() so the text stays hidden."],
+["l3","GUI in NetBeans","Which code checks if the username is \"admin\"?","user.equals(\"admin\")",["user = \"admin\"","user.length(\"admin\")","user.print(\"admin\")"],"Use equals() to compare Strings in Java."],
+["l3","GUI in NetBeans","What happens in the login form if the password is wrong?","An error message is shown",["The computer turns off","The form is deleted","Nothing ever happens"],"The if/else shows \"Incorrect username or password.\""],
+["l3","Events","What is an event?","An action that changes something, like a click",["A type of variable","A sorting method","A Java package"],"Clicks, key presses and scrolling are all events."],
+["l3","Events","What does a program do in event-driven programming?","Reacts to user actions like clicks",["Never stops running the same line","Ignores the user","Only sorts data"],"The code runs when an event happens."],
+["l3","Events","Which kind of event is clicking a button?","Foreground event",["Background event","Compile event","Sorting event"],"Foreground events happen when the user does something."],
+["l3","Events","Which kind of event is pressing a key on the keyboard?","Foreground event",["Background event","Compile event","Network event"],"The user caused it, so it is a foreground event."],
+["l3","Events","Which kind of event is a system interrupt?","Background event",["Foreground event","Click event","Typing event"],"Background events happen without the user."],
+["l3","Events","Which Java package gives us event classes?","java.awt.event",["java.util","java.lang","java.sql"],"For example, ActionEvent comes from java.awt.event."],
+["l3","Events","Which method runs in NetBeans when a button is clicked?","The button's ActionPerformed method",["main()","initComponents()","destroy()"],"Example: btnShowActionPerformed(ActionEvent evt)."],
+["l3","UI frameworks","Which library is used for Java desktop GUIs?","Swing",["Tkinter","React","Tomcat"],"Tkinter is for Python, and React is for the web."],
+["l3","UI frameworks","Which language uses the Tkinter GUI library?","Python",["Java","C#","HTML"],"Java uses Swing, C# uses Windows Forms."],
+["l3","UI frameworks","What do you use to build a web user interface?","HTML, CSS and JavaScript",["Only Java bytecode","Only flowcharts","Only pseudocode"],"Frameworks like React, Vue or Angular can help too."],
+];
+
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmt=t=>esc(t).replace(/\b([A-Za-z_.]+\(\)|java\.[a-z.]+\*?|import [^;]+;|x \+= 5|x = x [+*] 5|txtName\.\w+\([^)]*\))/g,'<code>$1</code>');
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+const $=id=>document.getElementById(id);
+const U={l1:"Lesson 1",l2:"Lesson 2",l3:"Lesson 3"};
+let sel="all",set=[],i=0,ans=[];
+
+const pool=s=>Q.map((q,k)=>k).filter(k=>s==="all"||Q[k][0]===s);
+
+function topics(){const ts=[...new Set(pool(sel).map(k=>Q[k][1]))];$("topics").innerHTML="<b>Topics:</b> "+ts.map(esc).join(" · ");}
+topics();
+["all","l1","l2","l3"].forEach(s=>$("n-"+s).textContent=pool(s).length+" questions");
+document.querySelectorAll(".choice").forEach(b=>b.addEventListener("click",()=>{sel=b.dataset.s;document.querySelectorAll(".choice").forEach(x=>x.setAttribute("aria-pressed",x===b));topics();}));
+
+
+function begin(keys){set=$("mix").checked?shuf(keys):keys.slice();i=0;ans=[];
+ $("start").hidden=true;$("res").hidden=true;$("quiz").hidden=false;show();}
+let who="";
+const nameIn=$("name");try{nameIn.value=localStorage.getItem("rq-name")||"";}catch(e){}
+nameIn.addEventListener("input",()=>{nameIn.classList.remove("bad");$("err").hidden=true;});
+$("go").addEventListener("click",()=>{who=nameIn.value.trim().replace(/\s+/g," ");
+ if(who.length<2){nameIn.classList.add("bad");$("err").hidden=false;nameIn.focus();return;}
+ try{localStorage.setItem("rq-name",who)}catch(e){}
+ $("who1").innerHTML="Student: <b>"+esc(who)+"</b>";begin(pool(sel));});
+nameIn.addEventListener("keydown",e=>{if(e.key==="Enter")$("go").click();});
+
+function show(){const q=Q[set[i]];
+ $("count").textContent=`Question ${i+1} of ${set.length}`;
+ const right=ans.filter(a=>a.ok).length;$("score").textContent=ans.length?`${right} correct so far`:"";
+ $("fill").style.width=(i/set.length*100)+"%";
+ $("tag").textContent=U[q[0]]+" · "+q[1];
+ $("qt").innerHTML=fmt(q[2]);
+ const os=q[4].length===1?[q[3],...q[4]].sort((a,b)=>a==="True"?-1:b==="True"?1:0):shuf([q[3],...q[4]]);
+ $("opts").innerHTML=os.map((o,n)=>`<button class="opt" data-c="${o===q[3]?1:0}"><span class="l">${"ABCD"[n]}</span><span>${fmt(o)}</span></button>`).join("");
+ $("fb").hidden=true;const nx=$("next");nx.disabled=true;nx.textContent=i===set.length-1?"See my result →":"Next question →";
+ $("opts").querySelector(".opt").focus({preventScroll:true});}
+
+$("opts").addEventListener("click",e=>{const b=e.target.closest(".opt");if(!b||b.disabled)return;const q=Q[set[i]],ok=b.dataset.c==="1";
+ $("opts").querySelectorAll(".opt").forEach(x=>{x.disabled=true;if(x.dataset.c==="1")x.classList.add("ok");});
+ if(!ok)b.classList.add("no");
+ ans.push({k:set[i],ok,pick:b.textContent.slice(1)});
+ const fb=$("fb");fb.className="fb "+(ok?"g":"r");fb.innerHTML=`<b>${ok?"Correct!":"Not quite. The answer is: "+fmt(q[3])}</b>${fmt(q[5])}`;fb.hidden=false;
+ const n=$("next");n.textContent=i===set.length-1?"See my result →":"Next question →";n.disabled=false;n.focus({preventScroll:true});n.scrollIntoView({block:"nearest",behavior:"smooth"});
+ const right=ans.filter(a=>a.ok).length;$("score").textContent=`${right} correct so far`;});
+
+$("next").addEventListener("click",()=>{if($("next").disabled)return;if(i<set.length-1){i++;show();window.scrollTo({top:$("quiz").offsetTop-16,behavior:"smooth"});}else result();});
+$("quit").addEventListener("click",()=>{if(ans.length)result();else{$("quiz").hidden=true;$("start").hidden=false;}});
+
+let filt="miss";
+function result(){$("quiz").hidden=true;$("res").hidden=false;
+ const d=new Date(),ds=d.toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"}),ts=d.toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit"});
+ const part=sel==="all"?"Unit 7":"Unit 7 · "+U[sel];
+ $("rh").textContent="Result for "+who;
+ $("who2").textContent=part+" review quiz · "+ds+", "+ts;
+ const n=ans.length,r=ans.filter(a=>a.ok).length,p=n?Math.round(r/n*100):0;
+ $("pct").textContent=p+"%";$("raw").textContent=`${r} of ${n} correct`+(n<set.length?` (answered ${n} of ${set.length})`:"");
+ const fn=who.split(" ")[0];
+ $("msg").textContent=p>=90?`Excellent work, ${fn}. You know these units well.`:p>=70?`Good job, ${fn}. Review the questions you missed below.`:p>=50?`A fair start, ${fn}. Go over the missed topics, then try again.`:`Keep going, ${fn}. Read the study guide notes for the missed topics, then try again.`;
+ const by={};ans.forEach(a=>{const t=Q[a.k][1];by[t]=by[t]||[0,0];by[t][1]++;if(a.ok)by[t][0]++;});
+ $("units").innerHTML=Object.entries(by).map(([t,[a,b]])=>`<div class="u"><b>${esc(t)}</b>${a} of ${b} correct<div class="m"><i style="width:${a/b*100}%"></i></div></div>`).join("");
+ $("redo").hidden=!ans.some(a=>!a.ok);
+ filt=ans.some(a=>!a.ok)?"miss":"all";list();
+ window.scrollTo({top:$("res").offsetTop-16,behavior:"smooth"});}
+function list(){document.querySelectorAll(".tabs2 button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.f===filt));
+ const xs=ans.filter(a=>filt==="all"||!a.ok);
+ $("list").innerHTML=xs.length?xs.map(a=>{const q=Q[a.k];return `<div class="ri"><p class="q">${fmt(q[2])}</p>${a.ok?"":`<p class="y">Your answer: ${fmt(a.pick)}</p>`}<p class="a">Correct answer: ${fmt(q[3])}</p><p class="e">${fmt(q[5])}</p></div>`}).join(""):`<p style="color:var(--mut)">No missed questions. Well done!</p>`;}
+document.querySelectorAll(".tabs2 button").forEach(b=>b.addEventListener("click",()=>{filt=b.dataset.f;list();}));
+$("again").addEventListener("click",()=>begin(set));
+$("redo").addEventListener("click",()=>begin(ans.filter(a=>!a.ok).map(a=>a.k)));
+$("home").addEventListener("click",()=>{$("res").hidden=true;$("start").hidden=false;window.scrollTo({top:0});});
+}
+</script>
+</body>
+</html>
